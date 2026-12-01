@@ -1,0 +1,199 @@
+[{
+	"_id": {
+		"$oid": "6adfaed7c6d2ab76fecb67a3"
+	},
+	"username": "carmen_vintage",
+	"avatarUrl": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150",
+	"bio": "Bio actualizada con ABAC test",
+	"city": "Madrid",
+	"country": "España",
+	"postalCode": "28001",
+	"ratingAverage": 4.9,
+	"ratingCount": 15,
+	"createdAt": {
+		"$date": "2026-10-26T19:49:43.424Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-26T19:50:05.5Z"
+	},
+	"userId": {
+		"$oid": "6adfaed7c6d2ab76fecb67a2"
+	}
+},
+{
+	"_id": {
+		"$oid": "6adfaed7c6d2ab76fecb67a5"
+	},
+	"username": "admin_vintod",
+	"avatarUrl": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150",
+	"bio": "Administrador del sistema Vintod",
+	"city": "Barcelona",
+	"country": "España",
+	"postalCode": "08001",
+	"ratingAverage": 5.0,
+	"ratingCount": 42,
+	"createdAt": {
+		"$date": "2026-10-26T19:49:43.446Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-26T19:49:43.446Z"
+	},
+	"userId": {
+		"$oid": "6adfaed7c6d2ab76fecb67a4"
+	}
+},
+{
+	"_id": {
+		"$oid": "6adfaede468ac795f19d2656"
+	},
+	"username": "user_1793044189912",
+	"avatarUrl": null,
+	"bio": null,
+	"city": "Valencia",
+	"country": "España",
+	"postalCode": null,
+	"ratingAverage": 0.0,
+	"ratingCount": 0,
+	"createdAt": {
+		"$date": "2026-10-26T19:49:50.077Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-26T19:49:50.077Z"
+	},
+	"userId": {
+		"$oid": "6adfaede468ac795f19d2655"
+	}
+},
+{
+	"_id": {
+		"$oid": "6ae4c490566eca7abec9de6c"
+	},
+	"username": "user_1793377423882",
+	"avatarUrl": null,
+	"bio": null,
+	"city": "Madrid",
+	"country": "España",
+	"postalCode": null,
+	"ratingAverage": 0.0,
+	"ratingCount": 0,
+	"createdAt": {
+		"$date": "2026-10-30T16:23:44.402Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-30T16:23:44.402Z"
+	},
+	"userId": {
+		"$oid": "6ae4c490566eca7abec9de6b"
+	}
+},
+{
+	"_id": {
+		"$oid": "6ae4c4c19481e8e26dc509eb"
+	},
+	"username": "u_1793377472794",
+	"avatarUrl": null,
+	"bio": null,
+	"city": null,
+	"country": "España",
+	"postalCode": null,
+	"ratingAverage": 0.0,
+	"ratingCount": 0,
+	"createdAt": {
+		"$date": "2026-10-30T16:24:33.017Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-30T16:24:33.017Z"
+	},
+	"userId": {
+		"$oid": "6ae4c4c19481e8e26dc509ea"
+	}
+},
+{
+	"_id": {
+		"$oid": "6ae4c50c9481e8e26dc509ed"
+	},
+	"username": "Mr.P",
+	"avatarUrl": "https://imgs.search.brave.com/n1jmiOW9OpiOkTFWt-6CyqeQ5ERMkwQ2lU0e9ZSYHXQ/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tb3Rv/ci5lbHBhaXMuY29t/L3dwLWNvbnRlbnQv/dXBsb2Fkcy8yMDIx/LzA5L1BFVUdFT1Rf/MzA4X1RFU1REUklW/RV8wOTIxVEMtOTMu/anBn",
+	"bio": "",
+	"city": "Ontinyent",
+	"country": "España",
+	"postalCode": "46870",
+	"ratingAverage": 4.75,
+	"ratingCount": 4,
+	"createdAt": {
+		"$date": "2026-10-30T16:25:48.054Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T23:28:34.641Z"
+	},
+	"userId": {
+		"$oid": "6ae4c50c9481e8e26dc509ec"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0f2309880aa60ddbd219e6"
+	},
+	"username": "e2e_buyer_mx53sdy6",
+	"avatarUrl": null,
+	"bio": null,
+	"city": null,
+	"country": "España",
+	"postalCode": null,
+	"ratingAverage": 0.0,
+	"ratingCount": 0,
+	"createdAt": {
+		"$date": "2026-12-01T19:42:01.716Z"
+	},
+	"updatedAt": {
+		"$date": "2026-12-01T19:42:01.716Z"
+	},
+	"userId": {
+		"$oid": "6b0f2309880aa60ddbd219e5"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0f23402a23302132d78323"
+	},
+	"username": "e2e_buyer_mx53tkjs",
+	"avatarUrl": null,
+	"bio": null,
+	"city": null,
+	"country": "España",
+	"postalCode": null,
+	"ratingAverage": 0.0,
+	"ratingCount": 0,
+	"createdAt": {
+		"$date": "2026-12-01T19:42:56.913Z"
+	},
+	"updatedAt": {
+		"$date": "2026-12-01T19:42:56.913Z"
+	},
+	"userId": {
+		"$oid": "6b0f23402a23302132d78322"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0f235292220263fb708297"
+	},
+	"username": "e2e_buyer_mx53txty",
+	"avatarUrl": null,
+	"bio": null,
+	"city": null,
+	"country": "España",
+	"postalCode": null,
+	"ratingAverage": 0.0,
+	"ratingCount": 0,
+	"createdAt": {
+		"$date": "2026-12-01T19:43:14.151Z"
+	},
+	"updatedAt": {
+		"$date": "2026-12-01T19:43:14.151Z"
+	},
+	"userId": {
+		"$oid": "6b0f235292220263fb708296"
+	}
+}]
+

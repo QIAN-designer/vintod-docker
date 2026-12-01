@@ -1,0 +1,19 @@
+[{
+	"_id": {
+		"$oid": "6b09b056b894b7b1a80b70ab"
+	},
+	"id_user": {
+		"$oid": "6ae4c50c9481e8e26dc509ec"
+	},
+	"total_price": 0.0,
+	"total_items": 0,
+	"createdAt": {
+		"$date": "2026-11-27T16:31:18.67Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T23:27:57.932Z"
+	},
+	"lockedBy": null,
+	"lockedUntil": null
+}]
+

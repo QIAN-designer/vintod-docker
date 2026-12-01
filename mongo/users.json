@@ -1,0 +1,154 @@
+[{
+	"_id": {
+		"$oid": "6adfaed7c6d2ab76fecb67a2"
+	},
+	"email": "carmen@vintod.com",
+	"password": "$argon2id$v=19$m=65536,p=4,t=3$FOJnjKQE8LRhBZD2ypLgrw$zDWiM3QtkJVlI4gA99d/yao1XMFyaIHryp+sD+AD+Tg",
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-10-26T19:49:43.424Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-26T19:49:43.424Z"
+	},
+	"roleId": {
+		"$oid": "6adfaed7c6d2ab76fecb67a0"
+	}
+},
+{
+	"_id": {
+		"$oid": "6adfaed7c6d2ab76fecb67a4"
+	},
+	"email": "admin@vintod.com",
+	"password": "$argon2id$v=19$m=65536,p=4,t=3$L5hzwEu+7OCINGHT4YNyxg$ybb4k1MdH+LCuPwW5r1BCfWsJooQI2MohcGJc3op8E4",
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-10-26T19:49:43.446Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-26T19:49:43.446Z"
+	},
+	"roleId": {
+		"$oid": "6adfaed7c6d2ab76fecb679f"
+	}
+},
+{
+	"_id": {
+		"$oid": "6adfaede468ac795f19d2655"
+	},
+	"email": "newuser_1793044189912@vintod.com",
+	"password": "$argon2id$v=19$m=65536,p=1,t=3$6TSJsJcCVYqcD27ZfrwykA$oA5AbgeVwC0c8MZ/ldswD3ZOhhq4L5+nQidlnCmrvcI",
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-10-26T19:49:50.077Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-26T19:49:50.077Z"
+	},
+	"roleId": {
+		"$oid": "6adfaed7c6d2ab76fecb67a0"
+	}
+},
+{
+	"_id": {
+		"$oid": "6ae4c490566eca7abec9de6b"
+	},
+	"email": "test_1793377423882@vintod.com",
+	"password": "$argon2id$v=19$m=65536,p=1,t=3$nB/7jLU5vCgl0visL3rxBA$lkgd2D4rYm5OdPtj0iKwS4CSqJsiPYeixbUXjx5/nCs",
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-10-30T16:23:44.402Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-30T16:23:44.402Z"
+	},
+	"roleId": {
+		"$oid": "6adfaed7c6d2ab76fecb67a0"
+	}
+},
+{
+	"_id": {
+		"$oid": "6ae4c4c19481e8e26dc509ea"
+	},
+	"email": "u_1793377472794@vintod.com",
+	"password": "$argon2id$v=19$m=65536,p=1,t=3$Y5pQY/n1FvLNohN4twah2A$gKNnJK47qUy6Hpxt3uQFMRRSvJpczsFbBngElH7bIoE",
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-10-30T16:24:33.017Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-30T16:24:33.017Z"
+	},
+	"roleId": {
+		"$oid": "6adfaed7c6d2ab76fecb67a0"
+	}
+},
+{
+	"_id": {
+		"$oid": "6ae4c50c9481e8e26dc509ec"
+	},
+	"email": "castelloquilispablo@gmail.com",
+	"password": "$argon2id$v=19$m=65536,p=1,t=3$WqvcnNe4VvYrARnQ0iAJ0Q$R/MWSjNrjIo3ycjFh2gtCkZt4eGxGkzLYg2QVFQzgpA",
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-10-30T16:25:48.054Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-10T19:32:46.068Z"
+	},
+	"roleId": {
+		"$oid": "6adfaed7c6d2ab76fecb679f"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0f2309880aa60ddbd219e5"
+	},
+	"email": "e2e_buyer_mx53sdy6@vintod.test",
+	"password": "$argon2id$v=19$m=65536,p=1,t=3$1GqnxyD5TVycWrpKoPRbDQ$EstUIWYejXLZsQ3UPP1eLwFmmJP40UBsn8IUwx9EA2U",
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-12-01T19:42:01.716Z"
+	},
+	"updatedAt": {
+		"$date": "2026-12-01T19:42:01.716Z"
+	},
+	"roleId": {
+		"$oid": "6adfaed7c6d2ab76fecb67a0"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0f23402a23302132d78322"
+	},
+	"email": "e2e_buyer_mx53tkjs@vintod.test",
+	"password": "$argon2id$v=19$m=65536,p=1,t=3$Hqs7cQ3XcVcPOGm0ceBtkg$+u6VNTqtGb7xf0R5xR0dNF0XWRbO86sVVhBpuLm1iFg",
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-12-01T19:42:56.913Z"
+	},
+	"updatedAt": {
+		"$date": "2026-12-01T19:42:56.913Z"
+	},
+	"roleId": {
+		"$oid": "6adfaed7c6d2ab76fecb67a0"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0f235292220263fb708296"
+	},
+	"email": "e2e_buyer_mx53txty@vintod.test",
+	"password": "$argon2id$v=19$m=65536,p=1,t=3$0KJKcKzY5I00KZTjOGTMQg$Vq3VNz+ExFlVCwuUwtGxcUTmd+JU4vdGqfimjuwxA2g",
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-12-01T19:43:14.151Z"
+	},
+	"updatedAt": {
+		"$date": "2026-12-01T19:43:14.151Z"
+	},
+	"roleId": {
+		"$oid": "6adfaed7c6d2ab76fecb67a0"
+	}
+}]
+

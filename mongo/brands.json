@@ -1,0 +1,76 @@
+[{
+	"_id": {
+		"$oid": "6adfaed7c6d2ab76fecb67aa"
+	},
+	"name": "Nike",
+	"slug": "nike",
+	"logoUrl": "https://logo.clearbit.com/nike.com",
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-10-26T19:49:43.476Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-26T19:49:43.476Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6adfaed7c6d2ab76fecb67ab"
+	},
+	"name": "Levi's",
+	"slug": "levis",
+	"logoUrl": "https://logo.clearbit.com/levi.com",
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-10-26T19:49:43.48Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-26T19:49:43.48Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6adfaed7c6d2ab76fecb67ac"
+	},
+	"name": "Adidas",
+	"slug": "adidas",
+	"logoUrl": "https://logo.clearbit.com/adidas.com",
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-10-26T19:49:43.487Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-26T19:49:43.487Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6adfaed7c6d2ab76fecb67ad"
+	},
+	"name": "Zara",
+	"slug": "zara",
+	"logoUrl": "https://logo.clearbit.com/zara.com",
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-10-26T19:49:43.49Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-26T19:49:43.49Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6adfaed7c6d2ab76fecb67ae"
+	},
+	"name": "Vans",
+	"slug": "vans",
+	"logoUrl": "https://logo.clearbit.com/vans.com",
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-10-26T19:49:43.495Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-26T19:49:43.495Z"
+	}
+}]
+

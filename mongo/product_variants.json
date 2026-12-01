@@ -1,0 +1,127 @@
+[{
+	"_id": {
+		"$oid": "6adfaed7c6d2ab76fecb67b0"
+	},
+	"sku": "SKU-SUDADERA-CON-CAPUCHA-VINTAGE-1",
+	"size": "L",
+	"color": "Gris jaspeado",
+	"condition": "Muy bueno",
+	"price": 24.99,
+	"stock": 1,
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-10-26T19:49:43.508Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-26T19:49:43.508Z"
+	},
+	"productId": {
+		"$oid": "6adfaed7c6d2ab76fecb67af"
+	}
+},
+{
+	"_id": {
+		"$oid": "6adfaed7c6d2ab76fecb67b3"
+	},
+	"sku": "SKU-PANTALONES-VAQUEROS-501-1",
+	"size": "W32 L30",
+	"color": "Azul denim",
+	"condition": "Excelente",
+	"price": 38.0,
+	"stock": 1,
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-10-26T19:49:43.526Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-26T19:49:43.526Z"
+	},
+	"productId": {
+		"$oid": "6adfaed7c6d2ab76fecb67b2"
+	}
+},
+{
+	"_id": {
+		"$oid": "6adfaed7c6d2ab76fecb67b6"
+	},
+	"sku": "SKU-ZAPATILLAS-DEPORTIVAS-RETRO-1",
+	"size": "42",
+	"color": "Blanco / Gris",
+	"condition": "Bueno",
+	"price": 45.5,
+	"stock": 1,
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-10-26T19:49:43.542Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-26T19:49:43.542Z"
+	},
+	"productId": {
+		"$oid": "6adfaed7c6d2ab76fecb67b5"
+	}
+},
+{
+	"_id": {
+		"$oid": "6adfaed7c6d2ab76fecb67b9"
+	},
+	"sku": "SKU-CAZADORA-VAQUERA-BORREGUILLO-1",
+	"size": "M",
+	"color": "Azul claro",
+	"condition": "Nuevo con etiquetas",
+	"price": 55.0,
+	"stock": 1,
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-10-26T19:49:43.557Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-26T19:49:43.557Z"
+	},
+	"productId": {
+		"$oid": "6adfaed7c6d2ab76fecb67b8"
+	}
+},
+{
+	"_id": {
+		"$oid": "6adfaed7c6d2ab76fecb67bc"
+	},
+	"sku": "SKU-CAMISETA-GR-FICA-SKATE-1",
+	"size": "S",
+	"color": "Negro",
+	"condition": "Muy bueno",
+	"price": 12.0,
+	"stock": 1,
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-10-26T19:49:43.573Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-26T19:49:43.573Z"
+	},
+	"productId": {
+		"$oid": "6adfaed7c6d2ab76fecb67bb"
+	}
+},
+{
+	"_id": {
+		"$oid": "6afcaa11bb135d0b4ef251c4"
+	},
+	"sku": "SKU-PRUEBA-1-1",
+	"size": "38",
+	"color": null,
+	"condition": "Muy bueno",
+	"price": 10.0,
+	"stock": 1,
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-17T19:25:05.396Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-17T19:25:05.396Z"
+	},
+	"productId": {
+		"$oid": "6afcaa11bb135d0b4ef251c3"
+	}
+}]
+

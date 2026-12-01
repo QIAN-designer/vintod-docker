@@ -1,0 +1,220 @@
+[{
+	"_id": {
+		"$oid": "6b0e023f651c5cdfb8f98237"
+	},
+	"key": "6ae4c50c9481e8e26dc509ec:9f1d2b2f-becc-44c9-b14e-ca39eb419667",
+	"userId": {
+		"$oid": "6ae4c50c9481e8e26dc509ec"
+	},
+	"method": "POST",
+	"path": "/api/cart/items",
+	"requestHash": "9feb2a8bff6a85ecc926657c292df686bd95c8c13592057515819d0ae79f9d27",
+	"status": "COMPLETED",
+	"expiresAt": {
+		"$date": "2026-12-01T23:09:51.083Z"
+	},
+	"createdAt": {
+		"$date": "2026-11-30T23:09:51.094Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T23:09:51.173Z"
+	},
+	"statusCode": 400,
+	"responseBody": {
+		"success": false,
+		"error": {
+			"message": "No hay suficiente stock disponible (stock máximo: 1).",
+			"statusCode": 400
+		}
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0e066b651c5cdfb8f9823f"
+	},
+	"key": "6ae4c50c9481e8e26dc509ec:7a1c872a-7594-4178-a269-4347952b2a61",
+	"userId": {
+		"$oid": "6ae4c50c9481e8e26dc509ec"
+	},
+	"method": "POST",
+	"path": "/api/cart/items",
+	"requestHash": "9feb2a8bff6a85ecc926657c292df686bd95c8c13592057515819d0ae79f9d27",
+	"status": "COMPLETED",
+	"expiresAt": {
+		"$date": "2026-12-01T23:27:39.758Z"
+	},
+	"createdAt": {
+		"$date": "2026-11-30T23:27:39.801Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T23:27:39.846Z"
+	},
+	"statusCode": 400,
+	"responseBody": {
+		"success": false,
+		"error": {
+			"message": "No hay suficiente stock disponible (stock máximo: 1).",
+			"statusCode": 400
+		}
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0e0670651c5cdfb8f98240"
+	},
+	"key": "6ae4c50c9481e8e26dc509ec:c6e0ec0a-0a58-4dfe-801c-218b78a0ca44",
+	"userId": {
+		"$oid": "6ae4c50c9481e8e26dc509ec"
+	},
+	"method": "POST",
+	"path": "/api/cart/items",
+	"requestHash": "98ed8d5837288e145f0e6d029edd6df69c4baf55548fa7b3dfc9061bc72bf3bd",
+	"status": "COMPLETED",
+	"expiresAt": {
+		"$date": "2026-12-01T23:27:44.689Z"
+	},
+	"createdAt": {
+		"$date": "2026-11-30T23:27:44.697Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T23:27:44.781Z"
+	},
+	"statusCode": 201,
+	"responseBody": {
+		"success": true,
+		"data": {
+			"id": "6b09b056b894b7b1a80b70ab",
+			"id_user": "6ae4c50c9481e8e26dc509ec",
+			"total_price": 67,
+			"total_items": 2,
+			"updatedAt": "2026-11-30T23:27:44.750Z",
+			"items": [
+				{
+					"id": "6b0e0670651c5cdfb8f98241",
+					"id_cart": "6b09b056b894b7b1a80b70ab",
+					"id_variant": "6adfaed7c6d2ab76fecb67b9",
+					"quantity": 1,
+					"price": 55,
+					"subtotal": 55,
+					"variant": {
+						"id": "6adfaed7c6d2ab76fecb67b9",
+						"size": "M",
+						"color": "Azul claro",
+						"condition": "Nuevo con etiquetas",
+						"price": 55,
+						"stock": 1,
+						"image": "https://images.unsplash.com/photo-1544441893-675973e31985?w=600"
+					},
+					"product": {
+						"id": "6adfaed7c6d2ab76fecb67b8",
+						"title": "Cazadora vaquera borreguillo",
+						"slug": "cazadora-vaquera-borreguillo",
+						"status": "available",
+						"brand": "Zara",
+						"category": "Abrigos y cazadoras",
+						"seller": {
+							"id": "6adfaed7c6d2ab76fecb67a2",
+							"username": "carmen_vintage",
+							"avatarUrl": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150"
+						}
+					}
+				},
+				{
+					"id": "6b09b16db894b7b1a80b70af",
+					"id_cart": "6b09b056b894b7b1a80b70ab",
+					"id_variant": "6adfaed7c6d2ab76fecb67bc",
+					"quantity": 1,
+					"price": 12,
+					"subtotal": 12,
+					"variant": {
+						"id": "6adfaed7c6d2ab76fecb67bc",
+						"size": "S",
+						"color": "Negro",
+						"condition": "Muy bueno",
+						"price": 12,
+						"stock": 1,
+						"image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?w=600"
+					},
+					"product": {
+						"id": "6adfaed7c6d2ab76fecb67bb",
+						"title": "Camiseta gráfica skate",
+						"slug": "camiseta-gr-fica-skate",
+						"status": "available",
+						"brand": "Vans",
+						"category": "Camisetas",
+						"seller": {
+							"id": "6adfaed7c6d2ab76fecb67a2",
+							"username": "carmen_vintage",
+							"avatarUrl": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150"
+						}
+					}
+				}
+			]
+		}
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0e067d651c5cdfb8f98242"
+	},
+	"key": "6ae4c50c9481e8e26dc509ec:5c507585-3b2b-42ee-ab30-77f9f5d875e1",
+	"userId": {
+		"$oid": "6ae4c50c9481e8e26dc509ec"
+	},
+	"method": "DELETE",
+	"path": "/api/cart/",
+	"requestHash": "a5a248e7541534f299a05714d257305aeb58785b203cc088ff12bb7033743c2b",
+	"status": "COMPLETED",
+	"expiresAt": {
+		"$date": "2026-12-01T23:27:57.879Z"
+	},
+	"createdAt": {
+		"$date": "2026-11-30T23:27:57.887Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T23:27:57.939Z"
+	},
+	"statusCode": 200,
+	"responseBody": {
+		"success": true,
+		"data": {
+			"id": "6b09b056b894b7b1a80b70ab",
+			"id_user": "6ae4c50c9481e8e26dc509ec",
+			"total_price": 0,
+			"total_items": 0,
+			"updatedAt": "2026-11-30T23:27:57.923Z",
+			"items": []
+		}
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0f235292220263fb708299"
+	},
+	"key": "6b0f235292220263fb708296:e2e-empty-38a4605e-d2f6-4f42-b7bd-581d83b3e16a",
+	"userId": {
+		"$oid": "6b0f235292220263fb708296"
+	},
+	"method": "POST",
+	"path": "/api/orders/from-cart",
+	"requestHash": "b1fd32e3d5d694000082a56d9851c958819257e3979487a1782c16e9bdbd8e0e",
+	"status": "COMPLETED",
+	"expiresAt": {
+		"$date": "2026-12-02T19:43:14.225Z"
+	},
+	"createdAt": {
+		"$date": "2026-12-01T19:43:14.238Z"
+	},
+	"updatedAt": {
+		"$date": "2026-12-01T19:43:14.32Z"
+	},
+	"statusCode": 400,
+	"responseBody": {
+		"success": false,
+		"error": {
+			"message": "Tu carrito está vacío. Añade al menos un artículo antes de confirmar.",
+			"statusCode": 400
+		}
+	}
+}]
+

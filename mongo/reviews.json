@@ -1,0 +1,77 @@
+[{
+	"_id": {
+		"$oid": "6b05e346ee40c20c79653560"
+	},
+	"rating": 5,
+	"comment": "Trato excelente y envío súper rápido. La prenda llegó impecable, tal cual las fotos.",
+	"authorId": {
+		"$oid": "6adfaed7c6d2ab76fecb67a2"
+	},
+	"targetUserId": {
+		"$oid": "6ae4c50c9481e8e26dc509ec"
+	},
+	"createdAt": {
+		"$date": "2026-11-24T19:19:34.399Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-24T19:19:34.399Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b05e346ee40c20c79653561"
+	},
+	"rating": 5,
+	"comment": "Vendedor 100% recomendable. Muy buena comunicación y empaquetado cuidado.",
+	"authorId": {
+		"$oid": "6adfaed7c6d2ab76fecb67a4"
+	},
+	"targetUserId": {
+		"$oid": "6ae4c50c9481e8e26dc509ec"
+	},
+	"createdAt": {
+		"$date": "2026-11-24T19:19:34.407Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-24T19:19:34.407Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b05e346ee40c20c79653562"
+	},
+	"rating": 4,
+	"comment": "Todo genial, la prenda estaba en muy buen estado. Tardó un día más de lo esperado pero perfecto.",
+	"authorId": {
+		"$oid": "6adfaede468ac795f19d2655"
+	},
+	"targetUserId": {
+		"$oid": "6ae4c50c9481e8e26dc509ec"
+	},
+	"createdAt": {
+		"$date": "2026-11-24T19:19:34.413Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-24T19:19:34.413Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b05e346ee40c20c79653563"
+	},
+	"rating": 5,
+	"comment": "Segunda vez que le compro y todo perfecto. ¡Repetiré sin duda!",
+	"authorId": {
+		"$oid": "6ae4c490566eca7abec9de6b"
+	},
+	"targetUserId": {
+		"$oid": "6ae4c50c9481e8e26dc509ec"
+	},
+	"createdAt": {
+		"$date": "2026-11-24T19:19:34.419Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-24T19:19:34.419Z"
+	}
+}]
+

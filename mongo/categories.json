@@ -1,0 +1,4048 @@
+[{
+	"_id": {
+		"$oid": "6adfaed7c6d2ab76fecb67a6"
+	},
+	"name": "Hombre",
+	"slug": "hombre",
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-10-26T19:49:43.454Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:51.948Z"
+	},
+	"parentId": null
+},
+{
+	"_id": {
+		"$oid": "6adfaed7c6d2ab76fecb67a7"
+	},
+	"name": "Mujer",
+	"slug": "mujer",
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-10-26T19:49:43.459Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:51.375Z"
+	},
+	"parentId": null
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c34b4b357f4965fa93"
+	},
+	"name": "Ropa",
+	"slug": "mujer-ropa",
+	"parentId": {
+		"$oid": "6adfaed7c6d2ab76fecb67a7"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:51.413Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:51.413Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c34b4b357f4965fa94"
+	},
+	"name": "Abrigos y cazadoras",
+	"slug": "mujer-ropa-abrigos-y-cazadoras",
+	"parentId": {
+		"$oid": "6b0dc9c34b4b357f4965fa93"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:51.425Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:51.425Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c34b4b357f4965fa95"
+	},
+	"name": "Jerséis y sudaderas",
+	"slug": "mujer-ropa-jerseis-y-sudaderas",
+	"parentId": {
+		"$oid": "6b0dc9c34b4b357f4965fa93"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:51.436Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:51.436Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c34b4b357f4965fa96"
+	},
+	"name": "Trajes y americanas",
+	"slug": "mujer-ropa-trajes-y-americanas",
+	"parentId": {
+		"$oid": "6b0dc9c34b4b357f4965fa93"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:51.447Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:51.447Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c34b4b357f4965fa97"
+	},
+	"name": "Vestidos",
+	"slug": "mujer-ropa-vestidos",
+	"parentId": {
+		"$oid": "6b0dc9c34b4b357f4965fa93"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:51.459Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:51.459Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c34b4b357f4965fa98"
+	},
+	"name": "Faldas",
+	"slug": "mujer-ropa-faldas",
+	"parentId": {
+		"$oid": "6b0dc9c34b4b357f4965fa93"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:51.472Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:51.472Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c34b4b357f4965fa99"
+	},
+	"name": "Tops y camisetas",
+	"slug": "mujer-ropa-tops-y-camisetas",
+	"parentId": {
+		"$oid": "6b0dc9c34b4b357f4965fa93"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:51.485Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:51.485Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c34b4b357f4965fa9a"
+	},
+	"name": "Vaqueros",
+	"slug": "mujer-ropa-vaqueros",
+	"parentId": {
+		"$oid": "6b0dc9c34b4b357f4965fa93"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:51.499Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:51.499Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c34b4b357f4965fa9b"
+	},
+	"name": "Pantalones y leggings",
+	"slug": "mujer-ropa-pantalones-y-leggings",
+	"parentId": {
+		"$oid": "6b0dc9c34b4b357f4965fa93"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:51.511Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:51.511Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c34b4b357f4965fa9c"
+	},
+	"name": "Shorts y pantalones cortos",
+	"slug": "mujer-ropa-shorts-y-pantalones-cortos",
+	"parentId": {
+		"$oid": "6b0dc9c34b4b357f4965fa93"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:51.521Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:51.521Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c34b4b357f4965fa9d"
+	},
+	"name": "Monos",
+	"slug": "mujer-ropa-monos",
+	"parentId": {
+		"$oid": "6b0dc9c34b4b357f4965fa93"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:51.533Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:51.533Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c34b4b357f4965fa9e"
+	},
+	"name": "Ropa de baño",
+	"slug": "mujer-ropa-ropa-de-bano",
+	"parentId": {
+		"$oid": "6b0dc9c34b4b357f4965fa93"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:51.542Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:51.542Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c34b4b357f4965fa9f"
+	},
+	"name": "Lencería y pijamas",
+	"slug": "mujer-ropa-lenceria-y-pijamas",
+	"parentId": {
+		"$oid": "6b0dc9c34b4b357f4965fa93"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:51.552Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:51.552Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c34b4b357f4965faa0"
+	},
+	"name": "Ropa premamá",
+	"slug": "mujer-ropa-ropa-premama",
+	"parentId": {
+		"$oid": "6b0dc9c34b4b357f4965fa93"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:51.56Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:51.56Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c34b4b357f4965faa1"
+	},
+	"name": "Ropa deportiva",
+	"slug": "mujer-ropa-ropa-deportiva",
+	"parentId": {
+		"$oid": "6b0dc9c34b4b357f4965fa93"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:51.57Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:51.57Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c34b4b357f4965faa2"
+	},
+	"name": "Disfraces y ropa especial",
+	"slug": "mujer-ropa-disfraces-y-ropa-especial",
+	"parentId": {
+		"$oid": "6b0dc9c34b4b357f4965fa93"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:51.578Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:51.578Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c34b4b357f4965faa3"
+	},
+	"name": "Calzado",
+	"slug": "mujer-calzado",
+	"parentId": {
+		"$oid": "6adfaed7c6d2ab76fecb67a7"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:51.589Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:51.589Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c34b4b357f4965faa4"
+	},
+	"name": "Botas y botines",
+	"slug": "mujer-calzado-botas-y-botines",
+	"parentId": {
+		"$oid": "6b0dc9c34b4b357f4965faa3"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:51.6Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:51.6Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c34b4b357f4965faa5"
+	},
+	"name": "Tacones",
+	"slug": "mujer-calzado-tacones",
+	"parentId": {
+		"$oid": "6b0dc9c34b4b357f4965faa3"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:51.61Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:51.61Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c34b4b357f4965faa6"
+	},
+	"name": "Zapatos planos",
+	"slug": "mujer-calzado-zapatos-planos",
+	"parentId": {
+		"$oid": "6b0dc9c34b4b357f4965faa3"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:51.621Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:51.621Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c34b4b357f4965faa7"
+	},
+	"name": "Sandalias",
+	"slug": "mujer-calzado-sandalias",
+	"parentId": {
+		"$oid": "6b0dc9c34b4b357f4965faa3"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:51.632Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:51.632Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c34b4b357f4965faa8"
+	},
+	"name": "Zapatillas deportivas",
+	"slug": "mujer-calzado-zapatillas-deportivas",
+	"parentId": {
+		"$oid": "6b0dc9c34b4b357f4965faa3"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:51.643Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:51.643Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c34b4b357f4965faa9"
+	},
+	"name": "Zuecos y mulas",
+	"slug": "mujer-calzado-zuecos-y-mulas",
+	"parentId": {
+		"$oid": "6b0dc9c34b4b357f4965faa3"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:51.653Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:51.653Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c34b4b357f4965faaa"
+	},
+	"name": "Zapatillas de estar por casa",
+	"slug": "mujer-calzado-zapatillas-de-estar-por-casa",
+	"parentId": {
+		"$oid": "6b0dc9c34b4b357f4965faa3"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:51.665Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:51.665Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c34b4b357f4965faab"
+	},
+	"name": "Bolsos",
+	"slug": "mujer-bolsos",
+	"parentId": {
+		"$oid": "6adfaed7c6d2ab76fecb67a7"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:51.674Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:51.674Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c34b4b357f4965faac"
+	},
+	"name": "Bolsos de mano",
+	"slug": "mujer-bolsos-bolsos-de-mano",
+	"parentId": {
+		"$oid": "6b0dc9c34b4b357f4965faab"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:51.682Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:51.682Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c34b4b357f4965faad"
+	},
+	"name": "Bandoleras",
+	"slug": "mujer-bolsos-bandoleras",
+	"parentId": {
+		"$oid": "6b0dc9c34b4b357f4965faab"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:51.692Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:51.692Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c34b4b357f4965faae"
+	},
+	"name": "Mochilas",
+	"slug": "mujer-bolsos-mochilas",
+	"parentId": {
+		"$oid": "6b0dc9c34b4b357f4965faab"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:51.702Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:51.702Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c34b4b357f4965faaf"
+	},
+	"name": "Bolsos tote",
+	"slug": "mujer-bolsos-bolsos-tote",
+	"parentId": {
+		"$oid": "6b0dc9c34b4b357f4965faab"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:51.714Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:51.714Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c34b4b357f4965fab0"
+	},
+	"name": "Carteras de mano y clutches",
+	"slug": "mujer-bolsos-carteras-de-mano-y-clutches",
+	"parentId": {
+		"$oid": "6b0dc9c34b4b357f4965faab"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:51.725Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:51.725Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c34b4b357f4965fab1"
+	},
+	"name": "Riñoneras",
+	"slug": "mujer-bolsos-rinoneras",
+	"parentId": {
+		"$oid": "6b0dc9c34b4b357f4965faab"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:51.734Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:51.734Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c34b4b357f4965fab2"
+	},
+	"name": "Carteras y monederos",
+	"slug": "mujer-bolsos-carteras-y-monederos",
+	"parentId": {
+		"$oid": "6b0dc9c34b4b357f4965faab"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:51.743Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:51.743Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c34b4b357f4965fab3"
+	},
+	"name": "Maletas y bolsas de viaje",
+	"slug": "mujer-bolsos-maletas-y-bolsas-de-viaje",
+	"parentId": {
+		"$oid": "6b0dc9c34b4b357f4965faab"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:51.752Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:51.752Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c34b4b357f4965fab4"
+	},
+	"name": "Neceseres",
+	"slug": "mujer-bolsos-neceseres",
+	"parentId": {
+		"$oid": "6b0dc9c34b4b357f4965faab"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:51.762Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:51.762Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c34b4b357f4965fab5"
+	},
+	"name": "Accesorios",
+	"slug": "mujer-accesorios",
+	"parentId": {
+		"$oid": "6adfaed7c6d2ab76fecb67a7"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:51.773Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:51.773Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c34b4b357f4965fab6"
+	},
+	"name": "Joyería",
+	"slug": "mujer-accesorios-joyeria",
+	"parentId": {
+		"$oid": "6b0dc9c34b4b357f4965fab5"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:51.783Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:51.783Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c34b4b357f4965fab7"
+	},
+	"name": "Relojes",
+	"slug": "mujer-accesorios-relojes",
+	"parentId": {
+		"$oid": "6b0dc9c34b4b357f4965fab5"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:51.792Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:51.792Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c34b4b357f4965fab8"
+	},
+	"name": "Cinturones",
+	"slug": "mujer-accesorios-cinturones",
+	"parentId": {
+		"$oid": "6b0dc9c34b4b357f4965fab5"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:51.801Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:51.801Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c34b4b357f4965fab9"
+	},
+	"name": "Gafas de sol",
+	"slug": "mujer-accesorios-gafas-de-sol",
+	"parentId": {
+		"$oid": "6b0dc9c34b4b357f4965fab5"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:51.811Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:51.811Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c34b4b357f4965faba"
+	},
+	"name": "Pañuelos y bufandas",
+	"slug": "mujer-accesorios-panuelos-y-bufandas",
+	"parentId": {
+		"$oid": "6b0dc9c34b4b357f4965fab5"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:51.82Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:51.82Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c34b4b357f4965fabb"
+	},
+	"name": "Sombreros y gorras",
+	"slug": "mujer-accesorios-sombreros-y-gorras",
+	"parentId": {
+		"$oid": "6b0dc9c34b4b357f4965fab5"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:51.83Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:51.83Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c34b4b357f4965fabc"
+	},
+	"name": "Guantes",
+	"slug": "mujer-accesorios-guantes",
+	"parentId": {
+		"$oid": "6b0dc9c34b4b357f4965fab5"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:51.841Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:51.841Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c34b4b357f4965fabd"
+	},
+	"name": "Accesorios para el pelo",
+	"slug": "mujer-accesorios-accesorios-para-el-pelo",
+	"parentId": {
+		"$oid": "6b0dc9c34b4b357f4965fab5"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:51.85Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:51.85Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c34b4b357f4965fabe"
+	},
+	"name": "Paraguas",
+	"slug": "mujer-accesorios-paraguas",
+	"parentId": {
+		"$oid": "6b0dc9c34b4b357f4965fab5"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:51.859Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:51.859Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c34b4b357f4965fabf"
+	},
+	"name": "Llaveros",
+	"slug": "mujer-accesorios-llaveros",
+	"parentId": {
+		"$oid": "6b0dc9c34b4b357f4965fab5"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:51.867Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:51.867Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c34b4b357f4965fac0"
+	},
+	"name": "Belleza",
+	"slug": "mujer-belleza",
+	"parentId": {
+		"$oid": "6adfaed7c6d2ab76fecb67a7"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:51.876Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:51.876Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c34b4b357f4965fac1"
+	},
+	"name": "Maquillaje",
+	"slug": "mujer-belleza-maquillaje",
+	"parentId": {
+		"$oid": "6b0dc9c34b4b357f4965fac0"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:51.886Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:51.886Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c34b4b357f4965fac2"
+	},
+	"name": "Perfumes",
+	"slug": "mujer-belleza-perfumes",
+	"parentId": {
+		"$oid": "6b0dc9c34b4b357f4965fac0"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:51.896Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:51.896Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c34b4b357f4965fac3"
+	},
+	"name": "Cuidado facial",
+	"slug": "mujer-belleza-cuidado-facial",
+	"parentId": {
+		"$oid": "6b0dc9c34b4b357f4965fac0"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:51.905Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:51.905Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c34b4b357f4965fac4"
+	},
+	"name": "Cuidado corporal",
+	"slug": "mujer-belleza-cuidado-corporal",
+	"parentId": {
+		"$oid": "6b0dc9c34b4b357f4965fac0"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:51.914Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:51.914Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c34b4b357f4965fac5"
+	},
+	"name": "Cuidado del cabello",
+	"slug": "mujer-belleza-cuidado-del-cabello",
+	"parentId": {
+		"$oid": "6b0dc9c34b4b357f4965fac0"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:51.922Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:51.922Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c34b4b357f4965fac6"
+	},
+	"name": "Manicura y pedicura",
+	"slug": "mujer-belleza-manicura-y-pedicura",
+	"parentId": {
+		"$oid": "6b0dc9c34b4b357f4965fac0"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:51.93Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:51.93Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c34b4b357f4965fac7"
+	},
+	"name": "Accesorios de belleza",
+	"slug": "mujer-belleza-accesorios-de-belleza",
+	"parentId": {
+		"$oid": "6b0dc9c34b4b357f4965fac0"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:51.94Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:51.94Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c34b4b357f4965fac8"
+	},
+	"name": "Ropa",
+	"slug": "hombre-ropa",
+	"parentId": {
+		"$oid": "6adfaed7c6d2ab76fecb67a6"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:51.957Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:51.957Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c34b4b357f4965fac9"
+	},
+	"name": "Abrigos y cazadoras",
+	"slug": "hombre-ropa-abrigos-y-cazadoras",
+	"parentId": {
+		"$oid": "6b0dc9c34b4b357f4965fac8"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:51.966Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:51.966Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c34b4b357f4965faca"
+	},
+	"name": "Jerséis y sudaderas",
+	"slug": "hombre-ropa-jerseis-y-sudaderas",
+	"parentId": {
+		"$oid": "6b0dc9c34b4b357f4965fac8"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:51.977Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:51.977Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c34b4b357f4965facb"
+	},
+	"name": "Trajes y americanas",
+	"slug": "hombre-ropa-trajes-y-americanas",
+	"parentId": {
+		"$oid": "6b0dc9c34b4b357f4965fac8"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:51.991Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:51.991Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965facc"
+	},
+	"name": "Camisas",
+	"slug": "hombre-ropa-camisas",
+	"parentId": {
+		"$oid": "6b0dc9c34b4b357f4965fac8"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.004Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.004Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965facd"
+	},
+	"name": "Camisetas",
+	"slug": "hombre-ropa-camisetas",
+	"parentId": {
+		"$oid": "6b0dc9c34b4b357f4965fac8"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.015Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.015Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965face"
+	},
+	"name": "Vaqueros",
+	"slug": "hombre-ropa-vaqueros",
+	"parentId": {
+		"$oid": "6b0dc9c34b4b357f4965fac8"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.026Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.026Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965facf"
+	},
+	"name": "Pantalones",
+	"slug": "hombre-ropa-pantalones",
+	"parentId": {
+		"$oid": "6b0dc9c34b4b357f4965fac8"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.035Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.035Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fad0"
+	},
+	"name": "Shorts",
+	"slug": "hombre-ropa-shorts",
+	"parentId": {
+		"$oid": "6b0dc9c34b4b357f4965fac8"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.044Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.044Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fad1"
+	},
+	"name": "Ropa deportiva",
+	"slug": "hombre-ropa-ropa-deportiva",
+	"parentId": {
+		"$oid": "6b0dc9c34b4b357f4965fac8"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.052Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.052Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fad2"
+	},
+	"name": "Ropa de baño",
+	"slug": "hombre-ropa-ropa-de-bano",
+	"parentId": {
+		"$oid": "6b0dc9c34b4b357f4965fac8"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.062Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.062Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fad3"
+	},
+	"name": "Ropa interior y calcetines",
+	"slug": "hombre-ropa-ropa-interior-y-calcetines",
+	"parentId": {
+		"$oid": "6b0dc9c34b4b357f4965fac8"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.071Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.071Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fad4"
+	},
+	"name": "Pijamas",
+	"slug": "hombre-ropa-pijamas",
+	"parentId": {
+		"$oid": "6b0dc9c34b4b357f4965fac8"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.08Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.08Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fad5"
+	},
+	"name": "Disfraces",
+	"slug": "hombre-ropa-disfraces",
+	"parentId": {
+		"$oid": "6b0dc9c34b4b357f4965fac8"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.089Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.089Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fad6"
+	},
+	"name": "Calzado",
+	"slug": "hombre-calzado",
+	"parentId": {
+		"$oid": "6adfaed7c6d2ab76fecb67a6"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.098Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.098Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fad7"
+	},
+	"name": "Zapatillas deportivas",
+	"slug": "hombre-calzado-zapatillas-deportivas",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fad6"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.108Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.108Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fad8"
+	},
+	"name": "Zapatos de vestir",
+	"slug": "hombre-calzado-zapatos-de-vestir",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fad6"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.117Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.117Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fad9"
+	},
+	"name": "Botas",
+	"slug": "hombre-calzado-botas",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fad6"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.127Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.127Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fada"
+	},
+	"name": "Sandalias y chanclas",
+	"slug": "hombre-calzado-sandalias-y-chanclas",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fad6"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.135Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.135Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fadb"
+	},
+	"name": "Zapatillas de estar por casa",
+	"slug": "hombre-calzado-zapatillas-de-estar-por-casa",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fad6"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.143Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.143Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fadc"
+	},
+	"name": "Accesorios",
+	"slug": "hombre-accesorios",
+	"parentId": {
+		"$oid": "6adfaed7c6d2ab76fecb67a6"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.152Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.152Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fadd"
+	},
+	"name": "Bolsos y mochilas",
+	"slug": "hombre-accesorios-bolsos-y-mochilas",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fadc"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.161Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.161Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fade"
+	},
+	"name": "Carteras",
+	"slug": "hombre-accesorios-carteras",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fadc"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.17Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.17Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fadf"
+	},
+	"name": "Cinturones",
+	"slug": "hombre-accesorios-cinturones",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fadc"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.177Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.177Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fae0"
+	},
+	"name": "Relojes",
+	"slug": "hombre-accesorios-relojes",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fadc"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.183Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.183Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fae1"
+	},
+	"name": "Gafas de sol",
+	"slug": "hombre-accesorios-gafas-de-sol",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fadc"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.192Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.192Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fae2"
+	},
+	"name": "Gorras y sombreros",
+	"slug": "hombre-accesorios-gorras-y-sombreros",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fadc"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.201Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.201Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fae3"
+	},
+	"name": "Bufandas y pañuelos",
+	"slug": "hombre-accesorios-bufandas-y-panuelos",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fadc"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.209Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.209Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fae4"
+	},
+	"name": "Corbatas y pajaritas",
+	"slug": "hombre-accesorios-corbatas-y-pajaritas",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fadc"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.22Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.22Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fae5"
+	},
+	"name": "Guantes",
+	"slug": "hombre-accesorios-guantes",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fadc"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.229Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.229Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fae6"
+	},
+	"name": "Joyería masculina",
+	"slug": "hombre-accesorios-joyeria-masculina",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fadc"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.238Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.238Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fae7"
+	},
+	"name": "Cuidado personal",
+	"slug": "hombre-cuidado-personal",
+	"parentId": {
+		"$oid": "6adfaed7c6d2ab76fecb67a6"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.246Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.246Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fae8"
+	},
+	"name": "Perfumes y colonias",
+	"slug": "hombre-cuidado-personal-perfumes-y-colonias",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fae7"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.254Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.254Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fae9"
+	},
+	"name": "Cuidado facial y barba",
+	"slug": "hombre-cuidado-personal-cuidado-facial-y-barba",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fae7"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.265Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.265Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965faea"
+	},
+	"name": "Cuidado corporal",
+	"slug": "hombre-cuidado-personal-cuidado-corporal",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fae7"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.277Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.277Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965faeb"
+	},
+	"name": "Cuidado del cabello",
+	"slug": "hombre-cuidado-personal-cuidado-del-cabello",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fae7"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.293Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.293Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965faec"
+	},
+	"name": "Niños y Bebés",
+	"slug": "ninos-y-bebes",
+	"parentId": null,
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.304Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.304Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965faed"
+	},
+	"name": "Ropa para niña",
+	"slug": "ninos-y-bebes-ropa-para-nina",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965faec"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.313Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.313Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965faee"
+	},
+	"name": "Abrigos y chaquetas",
+	"slug": "ninos-y-bebes-ropa-para-nina-abrigos-y-chaquetas",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965faed"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.321Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.321Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965faef"
+	},
+	"name": "Vestidos y faldas",
+	"slug": "ninos-y-bebes-ropa-para-nina-vestidos-y-faldas",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965faed"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.328Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.328Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965faf0"
+	},
+	"name": "Conjuntos y camisetas",
+	"slug": "ninos-y-bebes-ropa-para-nina-conjuntos-y-camisetas",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965faed"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.336Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.336Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965faf1"
+	},
+	"name": "Pantalones y vaqueros",
+	"slug": "ninos-y-bebes-ropa-para-nina-pantalones-y-vaqueros",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965faed"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.344Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.344Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965faf2"
+	},
+	"name": "Calzado infantil",
+	"slug": "ninos-y-bebes-ropa-para-nina-calzado-infantil",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965faed"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.354Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.354Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965faf3"
+	},
+	"name": "Bebé niña (0-24 meses)",
+	"slug": "ninos-y-bebes-ropa-para-nina-bebe-nina-0-24-meses",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965faed"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.369Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.369Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965faf4"
+	},
+	"name": "Ropa para niño",
+	"slug": "ninos-y-bebes-ropa-para-nino",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965faec"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.379Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.379Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965faf5"
+	},
+	"name": "Abrigos y chaquetas",
+	"slug": "ninos-y-bebes-ropa-para-nino-abrigos-y-chaquetas",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965faf4"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.39Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.39Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965faf6"
+	},
+	"name": "Camisetas y jerséis",
+	"slug": "ninos-y-bebes-ropa-para-nino-camisetas-y-jerseis",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965faf4"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.401Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.401Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965faf7"
+	},
+	"name": "Conjuntos",
+	"slug": "ninos-y-bebes-ropa-para-nino-conjuntos",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965faf4"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.414Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.414Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965faf8"
+	},
+	"name": "Pantalones y vaqueros",
+	"slug": "ninos-y-bebes-ropa-para-nino-pantalones-y-vaqueros",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965faf4"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.426Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.426Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965faf9"
+	},
+	"name": "Calzado infantil",
+	"slug": "ninos-y-bebes-ropa-para-nino-calzado-infantil",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965faf4"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.436Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.436Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fafa"
+	},
+	"name": "Bebé niño (0-24 meses)",
+	"slug": "ninos-y-bebes-ropa-para-nino-bebe-nino-0-24-meses",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965faf4"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.447Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.447Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fafb"
+	},
+	"name": "Juguetes y juegos",
+	"slug": "ninos-y-bebes-juguetes-y-juegos",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965faec"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.455Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.455Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fafc"
+	},
+	"name": "Muñecas y accesorios",
+	"slug": "ninos-y-bebes-juguetes-y-juegos-munecas-y-accesorios",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fafb"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.462Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.462Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fafd"
+	},
+	"name": "Figuras de acción",
+	"slug": "ninos-y-bebes-juguetes-y-juegos-figuras-de-accion",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fafb"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.469Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.469Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fafe"
+	},
+	"name": "Juegos de construcción",
+	"slug": "ninos-y-bebes-juguetes-y-juegos-juegos-de-construccion",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fafb"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.477Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.477Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965faff"
+	},
+	"name": "Peluches",
+	"slug": "ninos-y-bebes-juguetes-y-juegos-peluches",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fafb"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.484Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.484Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fb00"
+	},
+	"name": "Juguetes educativos",
+	"slug": "ninos-y-bebes-juguetes-y-juegos-juguetes-educativos",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fafb"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.494Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.494Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fb01"
+	},
+	"name": "Vehículos de juguete",
+	"slug": "ninos-y-bebes-juguetes-y-juegos-vehiculos-de-juguete",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fafb"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.502Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.502Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fb02"
+	},
+	"name": "Juegos de exterior",
+	"slug": "ninos-y-bebes-juguetes-y-juegos-juegos-de-exterior",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fafb"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.51Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.51Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fb03"
+	},
+	"name": "Cuidado del bebé y puericultura",
+	"slug": "ninos-y-bebes-cuidado-del-bebe-y-puericultura",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965faec"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.518Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.518Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fb04"
+	},
+	"name": "Carritos y sillas de paseo",
+	"slug": "ninos-y-bebes-cuidado-del-bebe-y-puericultura-carritos-y-sillas-de-paseo",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fb03"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.526Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.526Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fb05"
+	},
+	"name": "Sillas de coche",
+	"slug": "ninos-y-bebes-cuidado-del-bebe-y-puericultura-sillas-de-coche",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fb03"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.534Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.534Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fb06"
+	},
+	"name": "Portabebés",
+	"slug": "ninos-y-bebes-cuidado-del-bebe-y-puericultura-portabebes",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fb03"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.542Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.542Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fb07"
+	},
+	"name": "Mobiliario infantil y cunas",
+	"slug": "ninos-y-bebes-cuidado-del-bebe-y-puericultura-mobiliario-infantil-y-cunas",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fb03"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.551Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.551Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fb08"
+	},
+	"name": "Lactancia y alimentación",
+	"slug": "ninos-y-bebes-cuidado-del-bebe-y-puericultura-lactancia-y-alimentacion",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fb03"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.56Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.56Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fb09"
+	},
+	"name": "Higiene y baño",
+	"slug": "ninos-y-bebes-cuidado-del-bebe-y-puericultura-higiene-y-bano",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fb03"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.568Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.568Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fb0a"
+	},
+	"name": "Seguridad infantil",
+	"slug": "ninos-y-bebes-cuidado-del-bebe-y-puericultura-seguridad-infantil",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fb03"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.576Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.576Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fb0b"
+	},
+	"name": "Monitores para bebés",
+	"slug": "ninos-y-bebes-cuidado-del-bebe-y-puericultura-monitores-para-bebes",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fb03"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.585Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.585Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fb0c"
+	},
+	"name": "Material escolar",
+	"slug": "ninos-y-bebes-material-escolar",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965faec"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.599Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.599Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fb0d"
+	},
+	"name": "Mochilas escolares",
+	"slug": "ninos-y-bebes-material-escolar-mochilas-escolares",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fb0c"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.609Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.609Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fb0e"
+	},
+	"name": "Estuches",
+	"slug": "ninos-y-bebes-material-escolar-estuches",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fb0c"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.617Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.617Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fb0f"
+	},
+	"name": "Material de papelería",
+	"slug": "ninos-y-bebes-material-escolar-material-de-papeleria",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fb0c"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.627Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.627Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fb10"
+	},
+	"name": "Hogar",
+	"slug": "hogar",
+	"parentId": null,
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.642Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.642Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fb11"
+	},
+	"name": "Textiles",
+	"slug": "hogar-textiles",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fb10"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.658Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.658Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fb12"
+	},
+	"name": "Ropa de cama",
+	"slug": "hogar-textiles-ropa-de-cama",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fb11"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.668Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.668Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fb13"
+	},
+	"name": "Cojines y mantas",
+	"slug": "hogar-textiles-cojines-y-mantas",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fb11"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.683Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.683Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fb14"
+	},
+	"name": "Cortinas y estores",
+	"slug": "hogar-textiles-cortinas-y-estores",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fb11"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.698Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.698Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fb15"
+	},
+	"name": "Alfombras",
+	"slug": "hogar-textiles-alfombras",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fb11"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.715Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.715Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fb16"
+	},
+	"name": "Toallas y textiles de baño",
+	"slug": "hogar-textiles-toallas-y-textiles-de-bano",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fb11"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.729Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.729Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fb17"
+	},
+	"name": "Mantelería y textiles de cocina",
+	"slug": "hogar-textiles-manteleria-y-textiles-de-cocina",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fb11"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.742Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.742Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fb18"
+	},
+	"name": "Decoración",
+	"slug": "hogar-decoracion",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fb10"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.752Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.752Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fb19"
+	},
+	"name": "Cuadros y láminas",
+	"slug": "hogar-decoracion-cuadros-y-laminas",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fb18"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.763Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.763Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fb1a"
+	},
+	"name": "Espejos",
+	"slug": "hogar-decoracion-espejos",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fb18"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.774Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.774Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fb1b"
+	},
+	"name": "Velas y portavelas",
+	"slug": "hogar-decoracion-velas-y-portavelas",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fb18"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.783Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.783Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fb1c"
+	},
+	"name": "Jarrones",
+	"slug": "hogar-decoracion-jarrones",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fb18"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.793Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.793Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fb1d"
+	},
+	"name": "Marcos de fotos",
+	"slug": "hogar-decoracion-marcos-de-fotos",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fb18"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.801Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.801Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fb1e"
+	},
+	"name": "Relojes de pared",
+	"slug": "hogar-decoracion-relojes-de-pared",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fb18"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.812Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.812Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fb1f"
+	},
+	"name": "Adornos y figuras",
+	"slug": "hogar-decoracion-adornos-y-figuras",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fb18"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.822Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.822Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fb20"
+	},
+	"name": "Iluminación",
+	"slug": "hogar-decoracion-iluminacion",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fb18"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.833Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.833Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fb21"
+	},
+	"name": "Menaje y cocina",
+	"slug": "hogar-menaje-y-cocina",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fb10"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.841Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.841Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fb22"
+	},
+	"name": "Vajilla",
+	"slug": "hogar-menaje-y-cocina-vajilla",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fb21"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.854Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.854Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fb23"
+	},
+	"name": "Cristalería y tazas",
+	"slug": "hogar-menaje-y-cocina-cristaleria-y-tazas",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fb21"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.863Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.863Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fb24"
+	},
+	"name": "Cubertería",
+	"slug": "hogar-menaje-y-cocina-cuberteria",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fb21"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.874Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.874Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fb25"
+	},
+	"name": "Utensilios de cocina",
+	"slug": "hogar-menaje-y-cocina-utensilios-de-cocina",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fb21"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.884Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.884Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fb26"
+	},
+	"name": "Ollas y sartenes",
+	"slug": "hogar-menaje-y-cocina-ollas-y-sartenes",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fb21"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.894Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.894Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fb27"
+	},
+	"name": "Recipientes y almacenaje de alimentos",
+	"slug": "hogar-menaje-y-cocina-recipientes-y-almacenaje-de-alimentos",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fb21"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.902Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.902Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fb28"
+	},
+	"name": "Pequeños accesorios de café y té",
+	"slug": "hogar-menaje-y-cocina-pequenos-accesorios-de-cafe-y-te",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fb21"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.911Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.911Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fb29"
+	},
+	"name": "Almacenaje y organización",
+	"slug": "hogar-almacenaje-y-organizacion",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fb10"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.918Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.918Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fb2a"
+	},
+	"name": "Cajas y cestas",
+	"slug": "hogar-almacenaje-y-organizacion-cajas-y-cestas",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fb29"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.926Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.926Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fb2b"
+	},
+	"name": "Perchas",
+	"slug": "hogar-almacenaje-y-organizacion-perchas",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fb29"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.935Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.935Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fb2c"
+	},
+	"name": "Organizadores de armario",
+	"slug": "hogar-almacenaje-y-organizacion-organizadores-de-armario",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fb29"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.943Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.943Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fb2d"
+	},
+	"name": "Pequeño mobiliario y jardín",
+	"slug": "hogar-pequeno-mobiliario-y-jardin",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fb10"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.951Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.951Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fb2e"
+	},
+	"name": "Mesas auxiliares",
+	"slug": "hogar-pequeno-mobiliario-y-jardin-mesas-auxiliares",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fb2d"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.959Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.959Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fb2f"
+	},
+	"name": "Sillas y taburetes",
+	"slug": "hogar-pequeno-mobiliario-y-jardin-sillas-y-taburetes",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fb2d"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.966Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.966Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fb30"
+	},
+	"name": "Estanterías",
+	"slug": "hogar-pequeno-mobiliario-y-jardin-estanterias",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fb2d"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.976Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.976Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fb31"
+	},
+	"name": "Macetas y accesorios de jardinería",
+	"slug": "hogar-pequeno-mobiliario-y-jardin-macetas-y-accesorios-de-jardineria",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fb2d"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.985Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.985Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c44b4b357f4965fb32"
+	},
+	"name": "Electrónica",
+	"slug": "electronica",
+	"parentId": null,
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:52.994Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:52.994Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb33"
+	},
+	"name": "Videojuegos y consolas",
+	"slug": "electronica-videojuegos-y-consolas",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fb32"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.002Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.002Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb34"
+	},
+	"name": "Consolas",
+	"slug": "electronica-videojuegos-y-consolas-consolas",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb33"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.011Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.011Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb35"
+	},
+	"name": "Videojuegos",
+	"slug": "electronica-videojuegos-y-consolas-videojuegos",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb33"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.02Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.02Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb36"
+	},
+	"name": "Mandos y accesorios",
+	"slug": "electronica-videojuegos-y-consolas-mandos-y-accesorios",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb33"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.029Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.029Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb37"
+	},
+	"name": "Realidad virtual",
+	"slug": "electronica-videojuegos-y-consolas-realidad-virtual",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb33"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.038Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.038Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb38"
+	},
+	"name": "Retrogaming",
+	"slug": "electronica-videojuegos-y-consolas-retrogaming",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb33"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.046Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.046Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb39"
+	},
+	"name": "Ordenadores y accesorios",
+	"slug": "electronica-ordenadores-y-accesorios",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fb32"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.053Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.053Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb3a"
+	},
+	"name": "Portátiles",
+	"slug": "electronica-ordenadores-y-accesorios-portatiles",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb39"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.061Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.061Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb3b"
+	},
+	"name": "Tabletas",
+	"slug": "electronica-ordenadores-y-accesorios-tabletas",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb39"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.072Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.072Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb3c"
+	},
+	"name": "Monitores",
+	"slug": "electronica-ordenadores-y-accesorios-monitores",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb39"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.082Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.082Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb3d"
+	},
+	"name": "Teclados y ratones",
+	"slug": "electronica-ordenadores-y-accesorios-teclados-y-ratones",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb39"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.091Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.091Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb3e"
+	},
+	"name": "Componentes y almacenamiento",
+	"slug": "electronica-ordenadores-y-accesorios-componentes-y-almacenamiento",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb39"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.099Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.099Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb3f"
+	},
+	"name": "Fundas y soportes",
+	"slug": "electronica-ordenadores-y-accesorios-fundas-y-soportes",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb39"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.107Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.107Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb40"
+	},
+	"name": "Teléfonos móviles y comunicación",
+	"slug": "electronica-telefonos-moviles-y-comunicacion",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fb32"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.116Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.116Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb41"
+	},
+	"name": "Smartphones",
+	"slug": "electronica-telefonos-moviles-y-comunicacion-smartphones",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb40"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.124Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.124Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb42"
+	},
+	"name": "Fundas y protectores",
+	"slug": "electronica-telefonos-moviles-y-comunicacion-fundas-y-protectores",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb40"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.133Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.133Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb43"
+	},
+	"name": "Cargadores y cables",
+	"slug": "electronica-telefonos-moviles-y-comunicacion-cargadores-y-cables",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb40"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.142Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.142Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb44"
+	},
+	"name": "Smartwatches y pulseras de actividad",
+	"slug": "electronica-telefonos-moviles-y-comunicacion-smartwatches-y-pulseras-de-actividad",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb40"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.151Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.151Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb45"
+	},
+	"name": "Audio y sonido",
+	"slug": "electronica-audio-y-sonido",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fb32"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.16Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.16Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb46"
+	},
+	"name": "Auriculares",
+	"slug": "electronica-audio-y-sonido-auriculares",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb45"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.168Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.168Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb47"
+	},
+	"name": "Altavoces portátiles",
+	"slug": "electronica-audio-y-sonido-altavoces-portatiles",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb45"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.177Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.177Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb48"
+	},
+	"name": "Equipos de música y reproductores",
+	"slug": "electronica-audio-y-sonido-equipos-de-musica-y-reproductores",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb45"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.186Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.186Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb49"
+	},
+	"name": "Cámaras y fotografía",
+	"slug": "electronica-camaras-y-fotografia",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fb32"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.194Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.194Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb4a"
+	},
+	"name": "Cámaras digitales y analógicas",
+	"slug": "electronica-camaras-y-fotografia-camaras-digitales-y-analogicas",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb49"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.203Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.203Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb4b"
+	},
+	"name": "Objetivos",
+	"slug": "electronica-camaras-y-fotografia-objetivos",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb49"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.213Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.213Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb4c"
+	},
+	"name": "Trípodes",
+	"slug": "electronica-camaras-y-fotografia-tripodes",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb49"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.224Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.224Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb4d"
+	},
+	"name": "Accesorios de fotografía",
+	"slug": "electronica-camaras-y-fotografia-accesorios-de-fotografia",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb49"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.236Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.236Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb4e"
+	},
+	"name": "Otros dispositivos",
+	"slug": "electronica-otros-dispositivos",
+	"parentId": {
+		"$oid": "6b0dc9c44b4b357f4965fb32"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.249Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.249Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb4f"
+	},
+	"name": "Lectores de e-books",
+	"slug": "electronica-otros-dispositivos-lectores-de-e-books",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb4e"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.258Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.258Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb50"
+	},
+	"name": "Pequeños electrodomésticos",
+	"slug": "electronica-otros-dispositivos-pequenos-electrodomesticos",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb4e"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.268Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.268Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb51"
+	},
+	"name": "Domótica y hogar inteligente",
+	"slug": "electronica-otros-dispositivos-domotica-y-hogar-inteligente",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb4e"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.277Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.277Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb52"
+	},
+	"name": "Entretenimiento",
+	"slug": "entretenimiento",
+	"parentId": null,
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.287Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.287Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb53"
+	},
+	"name": "Libros",
+	"slug": "entretenimiento-libros",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb52"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.298Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.298Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb54"
+	},
+	"name": "Ficción y literatura",
+	"slug": "entretenimiento-libros-ficcion-y-literatura",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb53"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.308Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.308Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb55"
+	},
+	"name": "No ficción",
+	"slug": "entretenimiento-libros-no-ficcion",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb53"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.317Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.317Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb56"
+	},
+	"name": "Libros infantiles y juveniles",
+	"slug": "entretenimiento-libros-libros-infantiles-y-juveniles",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb53"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.326Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.326Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb57"
+	},
+	"name": "Cómics y manga",
+	"slug": "entretenimiento-libros-comics-y-manga",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb53"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.334Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.334Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb58"
+	},
+	"name": "Libros de texto y estudio",
+	"slug": "entretenimiento-libros-libros-de-texto-y-estudio",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb53"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.344Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.344Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb59"
+	},
+	"name": "Revistas",
+	"slug": "entretenimiento-libros-revistas",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb53"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.353Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.353Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb5a"
+	},
+	"name": "Música y vídeo",
+	"slug": "entretenimiento-musica-y-video",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb52"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.362Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.362Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb5b"
+	},
+	"name": "Vinilos",
+	"slug": "entretenimiento-musica-y-video-vinilos",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb5a"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.371Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.371Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb5c"
+	},
+	"name": "CDs",
+	"slug": "entretenimiento-musica-y-video-cds",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb5a"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.383Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.383Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb5d"
+	},
+	"name": "Casetes",
+	"slug": "entretenimiento-musica-y-video-casetes",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb5a"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.394Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.394Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb5e"
+	},
+	"name": "DVDs y Blu-ray",
+	"slug": "entretenimiento-musica-y-video-dvds-y-blu-ray",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb5a"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.404Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.404Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb5f"
+	},
+	"name": "Juegos de mesa y puzles",
+	"slug": "entretenimiento-juegos-de-mesa-y-puzles",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb52"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.413Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.413Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb60"
+	},
+	"name": "Juegos de mesa",
+	"slug": "entretenimiento-juegos-de-mesa-y-puzles-juegos-de-mesa",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb5f"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.422Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.422Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb61"
+	},
+	"name": "Juegos de cartas",
+	"slug": "entretenimiento-juegos-de-mesa-y-puzles-juegos-de-cartas",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb5f"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.431Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.431Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb62"
+	},
+	"name": "Puzles y rompecabezas",
+	"slug": "entretenimiento-juegos-de-mesa-y-puzles-puzles-y-rompecabezas",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb5f"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.439Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.439Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb63"
+	},
+	"name": "Mascotas",
+	"slug": "mascotas",
+	"parentId": null,
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.448Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.448Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb64"
+	},
+	"name": "Perros",
+	"slug": "mascotas-perros",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb63"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.458Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.458Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb65"
+	},
+	"name": "Ropa y abrigos",
+	"slug": "mascotas-perros-ropa-y-abrigos",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb64"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.471Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.471Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb66"
+	},
+	"name": "Collares, arneses y correas",
+	"slug": "mascotas-perros-collares-arneses-y-correas",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb64"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.481Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.481Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb67"
+	},
+	"name": "Camas y mantas",
+	"slug": "mascotas-perros-camas-y-mantas",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb64"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.493Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.493Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb68"
+	},
+	"name": "Juguetes",
+	"slug": "mascotas-perros-juguetes",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb64"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.504Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.504Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb69"
+	},
+	"name": "Comederos y bebederos",
+	"slug": "mascotas-perros-comederos-y-bebederos",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb64"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.516Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.516Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb6a"
+	},
+	"name": "Transportines",
+	"slug": "mascotas-perros-transportines",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb64"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.527Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.527Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb6b"
+	},
+	"name": "Gatos",
+	"slug": "mascotas-gatos",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb63"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.537Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.537Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb6c"
+	},
+	"name": "Rascadores",
+	"slug": "mascotas-gatos-rascadores",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb6b"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.552Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.552Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb6d"
+	},
+	"name": "Camas",
+	"slug": "mascotas-gatos-camas",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb6b"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.564Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.564Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb6e"
+	},
+	"name": "Juguetes",
+	"slug": "mascotas-gatos-juguetes",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb6b"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.576Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.576Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb6f"
+	},
+	"name": "Areneros y accesorios",
+	"slug": "mascotas-gatos-areneros-y-accesorios",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb6b"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.587Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.587Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb70"
+	},
+	"name": "Transportines",
+	"slug": "mascotas-gatos-transportines",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb6b"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.597Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.597Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb71"
+	},
+	"name": "Collares",
+	"slug": "mascotas-gatos-collares",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb6b"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.607Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.607Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb72"
+	},
+	"name": "Otros animales",
+	"slug": "mascotas-otros-animales",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb63"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.618Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.618Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb73"
+	},
+	"name": "Accesorios para aves, roedores, peces o reptiles",
+	"slug": "mascotas-otros-animales-accesorios-para-aves-roedores-peces-o-reptiles",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb72"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.632Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.632Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb74"
+	},
+	"name": "Deporte y aire libre",
+	"slug": "deporte-y-aire-libre",
+	"parentId": null,
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.644Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.644Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb75"
+	},
+	"name": "Equipamiento deportivo",
+	"slug": "deporte-y-aire-libre-equipamiento-deportivo",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb74"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.655Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.655Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb76"
+	},
+	"name": "Fitness y yoga",
+	"slug": "deporte-y-aire-libre-equipamiento-deportivo-fitness-y-yoga",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb75"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.666Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.666Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb77"
+	},
+	"name": "Ciclismo",
+	"slug": "deporte-y-aire-libre-equipamiento-deportivo-ciclismo",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb75"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.677Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.677Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb78"
+	},
+	"name": "Deportes de raqueta",
+	"slug": "deporte-y-aire-libre-equipamiento-deportivo-deportes-de-raqueta",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb75"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.687Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.687Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb79"
+	},
+	"name": "Deportes acuáticos",
+	"slug": "deporte-y-aire-libre-equipamiento-deportivo-deportes-acuaticos",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb75"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.698Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.698Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb7a"
+	},
+	"name": "Deportes de invierno",
+	"slug": "deporte-y-aire-libre-equipamiento-deportivo-deportes-de-invierno",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb75"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.712Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.712Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb7b"
+	},
+	"name": "Acampada y senderismo",
+	"slug": "deporte-y-aire-libre-acampada-y-senderismo",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb74"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.722Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.722Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb7c"
+	},
+	"name": "Mochilas de montaña",
+	"slug": "deporte-y-aire-libre-acampada-y-senderismo-mochilas-de-montana",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb7b"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.732Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.732Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb7d"
+	},
+	"name": "Tiendas de campaña",
+	"slug": "deporte-y-aire-libre-acampada-y-senderismo-tiendas-de-campana",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb7b"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.742Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.742Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb7e"
+	},
+	"name": "Sacos de dormir",
+	"slug": "deporte-y-aire-libre-acampada-y-senderismo-sacos-de-dormir",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb7b"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.752Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.752Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0dc9c54b4b357f4965fb7f"
+	},
+	"name": "Accesorios de camping",
+	"slug": "deporte-y-aire-libre-acampada-y-senderismo-accesorios-de-camping",
+	"parentId": {
+		"$oid": "6b0dc9c54b4b357f4965fb7b"
+	},
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-30T19:08:53.761Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T19:08:53.761Z"
+	}
+}]
+

@@ -1,0 +1,43 @@
+[{
+	"_id": {
+		"$oid": "6adfaed7c6d2ab76fecb679f"
+	},
+	"name": "ADMIN",
+	"description": "Administrador general del sistema",
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-10-26T19:49:43.29Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-26T19:49:43.29Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6adfaed7c6d2ab76fecb67a0"
+	},
+	"name": "USER",
+	"description": "Usuario comprador/vendedor del marketplace",
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-10-26T19:49:43.297Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-26T19:49:43.297Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6adfaed7c6d2ab76fecb67a1"
+	},
+	"name": "MODERATOR",
+	"description": "Moderador de catálogo",
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-10-26T19:49:43.304Z"
+	},
+	"updatedAt": {
+		"$date": "2026-10-26T19:49:43.304Z"
+	}
+}]
+

@@ -1,0 +1,29 @@
+[{
+	"_id": {
+		"$oid": "6b05dfc28a7ba505cdcb8bc0"
+	},
+	"userId": {
+		"$oid": "6ae4c50c9481e8e26dc509ec"
+	},
+	"productId": {
+		"$oid": "6afcaa11bb135d0b4ef251c3"
+	},
+	"createdAt": {
+		"$date": "2026-11-24T19:04:34.984Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0e0242651c5cdfb8f98238"
+	},
+	"userId": {
+		"$oid": "6ae4c50c9481e8e26dc509ec"
+	},
+	"productId": {
+		"$oid": "6adfaed7c6d2ab76fecb67bb"
+	},
+	"createdAt": {
+		"$date": "2026-11-30T23:09:54.115Z"
+	}
+}]
+

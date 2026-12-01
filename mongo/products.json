@@ -1,0 +1,161 @@
+[{
+	"_id": {
+		"$oid": "6adfaed7c6d2ab76fecb67af"
+	},
+	"title": "Sudadera con capucha vintage",
+	"slug": "sudadera-con-capucha-vintage",
+	"description": "Sudadera oversize estilo retro, algodón grueso y muy cómoda.",
+	"status": "available",
+	"viewsCount": 0,
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-10-26T19:49:43.503Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T23:18:51.732Z"
+	},
+	"sellerId": {
+		"$oid": "6adfaed7c6d2ab76fecb67a2"
+	},
+	"categoryId": {
+		"$oid": "6b0dc9c34b4b357f4965faca"
+	},
+	"brandId": {
+		"$oid": "6adfaed7c6d2ab76fecb67aa"
+	}
+},
+{
+	"_id": {
+		"$oid": "6adfaed7c6d2ab76fecb67b2"
+	},
+	"title": "Pantalones vaqueros 501",
+	"slug": "pantalones-vaqueros-501",
+	"description": "Vaqueros clásicos corte recto azul medio, poco uso.",
+	"status": "available",
+	"viewsCount": 0,
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-10-26T19:49:43.521Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T23:18:51.751Z"
+	},
+	"sellerId": {
+		"$oid": "6adfaed7c6d2ab76fecb67a2"
+	},
+	"categoryId": {
+		"$oid": "6b0dc9c44b4b357f4965face"
+	},
+	"brandId": {
+		"$oid": "6adfaed7c6d2ab76fecb67ab"
+	},
+	"visits": null
+},
+{
+	"_id": {
+		"$oid": "6adfaed7c6d2ab76fecb67b5"
+	},
+	"title": "Zapatillas deportivas retro",
+	"slug": "zapatillas-deportivas-retro",
+	"description": "Zapatillas blancas con detalles en ante gris. Sin caja original.",
+	"status": "available",
+	"viewsCount": 0,
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-10-26T19:49:43.539Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T23:18:51.768Z"
+	},
+	"sellerId": {
+		"$oid": "6adfaed7c6d2ab76fecb67a2"
+	},
+	"categoryId": {
+		"$oid": "6b0dc9c44b4b357f4965fad7"
+	},
+	"brandId": {
+		"$oid": "6adfaed7c6d2ab76fecb67ac"
+	}
+},
+{
+	"_id": {
+		"$oid": "6adfaed7c6d2ab76fecb67b8"
+	},
+	"title": "Cazadora vaquera borreguillo",
+	"slug": "cazadora-vaquera-borreguillo",
+	"description": "Chaqueta de abrigo forrada por dentro, perfecta para entretiempo y frío.",
+	"status": "available",
+	"viewsCount": 0,
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-10-26T19:49:43.553Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T23:18:51.782Z"
+	},
+	"sellerId": {
+		"$oid": "6adfaed7c6d2ab76fecb67a2"
+	},
+	"categoryId": {
+		"$oid": "6b0dc9c34b4b357f4965fa94"
+	},
+	"brandId": {
+		"$oid": "6adfaed7c6d2ab76fecb67ad"
+	}
+},
+{
+	"_id": {
+		"$oid": "6adfaed7c6d2ab76fecb67bb"
+	},
+	"title": "Camiseta gráfica skate",
+	"slug": "camiseta-gr-fica-skate",
+	"description": "Camiseta de algodón negro con estampado serigrafiado frontal.",
+	"status": "available",
+	"viewsCount": 0,
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-10-26T19:49:43.568Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T23:18:51.795Z"
+	},
+	"sellerId": {
+		"$oid": "6adfaed7c6d2ab76fecb67a2"
+	},
+	"categoryId": {
+		"$oid": "6b0dc9c44b4b357f4965facd"
+	},
+	"brandId": {
+		"$oid": "6adfaed7c6d2ab76fecb67ae"
+	},
+	"deletedAt": null,
+	"visits": null
+},
+{
+	"_id": {
+		"$oid": "6afcaa11bb135d0b4ef251c3"
+	},
+	"title": "Prueba 1",
+	"slug": "prueba-1",
+	"description": "Este articulo es de prueba",
+	"status": "available",
+	"viewsCount": 0,
+	"visits": 2,
+	"isActive": true,
+	"createdAt": {
+		"$date": "2026-11-17T19:25:05.337Z"
+	},
+	"updatedAt": {
+		"$date": "2026-11-30T23:18:51.809Z"
+	},
+	"sellerId": {
+		"$oid": "6ae4c50c9481e8e26dc509ec"
+	},
+	"categoryId": {
+		"$oid": "6b0dc9c34b4b357f4965faa8"
+	},
+	"brandId": {
+		"$oid": "6adfaed7c6d2ab76fecb67ac"
+	}
+}]
+
