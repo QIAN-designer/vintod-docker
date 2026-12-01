@@ -1,6 +1,7 @@
 services:
   mongo:
     build: ./mongo
+    image: ghcr.io/qian-designer/vintod-mongo:1.0
     container_name: vintod-mongo
     restart: unless-stopped
     ports:
@@ -20,6 +21,7 @@ services:
 
   app:
     build: .
+    image: ghcr.io/qian-designer/vintod-app:1.0
     container_name: vintod-app
     restart: unless-stopped
     ports:
