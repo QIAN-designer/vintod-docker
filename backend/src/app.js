@@ -23,7 +23,9 @@ const errorHandler = require('./middlewares/errorHandler');
 const app = express();
 
 // Middlewares de seguridad
-app.use(helmet());
+app.use(helmet({
+  contentSecurityPolicy: false,
+}));
 
 // Middlewares de logging
 // 1. Mostrar logs en la terminal
@@ -72,6 +74,15 @@ app.use('/api/reviews', reviewsRouter);
 app.use('/api/cart', cartRouter);
 app.use('/api/orders', ordersRouter);
 app.use('/api/bookings', bookingsRouter);
+
+// Servir frontend Angular compilado (si existe la carpeta public)
+const publicDir = path.join(__dirname, '../public');
+if (fs.existsSync(publicDir)) {
+  app.use(express.static(publicDir));
+  app.get(/^(?!\/api).*/, (req, res) => {
+    res.sendFile(path.join(publicDir, 'index.html'));
+  });
+}
 
 // Manejo de rutas no encontradas (404)
 app.use(notFound);
